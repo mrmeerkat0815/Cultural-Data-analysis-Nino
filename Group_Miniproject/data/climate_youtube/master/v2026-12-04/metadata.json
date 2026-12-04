@@ -1,0 +1,32 @@
+{
+  "version": "v2026-12-04",
+  "collected_at_utc": "2026-12-04T12:20:44.728548+00:00",
+  "channels": {
+    "CNN": "UCupvZG-5ko_eiXAupbDfxWw",
+    "FoxNews": "UCXIJgqnII2ZOINSWNOGFThA"
+  },
+  "periods": {
+    "before": [
+      "2018-08-01",
+      "2020-02-01"
+    ],
+    "after": [
+      "2020-08-01",
+      "2022-02-01"
+    ]
+  },
+  "search_query": "climate",
+  "local_filter": "regex 'climate' on title/description/tags",
+  "comments": {
+    "order": "relevance",
+    "max_per_video": 300,
+    "top_level_only": true
+  },
+  "api": "YouTube Data API v3 (search.list, videos.list, commentThreads.list)",
+  "known_limitations": [
+    "search.list is not exhaustive",
+    "statistics are cumulative at collection time",
+    "deleted or private videos are absent",
+    "comments are a relevance-ranked sample, not the full set"
+  ]
+}

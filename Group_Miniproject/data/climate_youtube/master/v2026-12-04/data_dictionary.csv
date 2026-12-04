@@ -1,0 +1,12 @@
+column,description,type
+video_id,YouTube 영상 ID (표 간 연결 키),str
+channel,CNN 또는 FoxNews,str
+period,"before = 2018-08~2020-01, after = 2020-08~2022-01",str
+video_published,영상 게시 시각 (UTC),datetime
+video_views / video_likes / video_comment_count,수집 시점 누적값 (게시 당시 값 아님),int
+engagement_rate,(좋아요 + 댓글 수) / 조회수,float
+age_days_at_collection,게시일부터 수집일까지 일수 (영상 나이 통제용),int
+n_comments_collected,실제로 수집된 댓글 수 (영상당 상한 있음),int
+comments_disabled,댓글이 막혀 있거나 수집되지 않은 영상,bool
+thumb_path,썸네일 파일의 상대 경로,str
+comment_text / comment_likes / comment_published,"댓글 본문, 좋아요 수, 작성 시각 (작성자명은 수집하지 않음)",str/int/datetime
