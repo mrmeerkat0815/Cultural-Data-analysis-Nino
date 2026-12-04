@@ -2,3 +2,13 @@
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+youtube_api_key.txt
+data_youtube/**/*.mp3
+data_youtube/**/*.webm
+data_youtube/**/*.m4a
+# Trained model checkpoints (files > 100 MB, too big for GitHub; re-created by running the Week 4 workshop)
+Week4/distilbert-base-cased-finetuned-emotion/
+Week4/t5-mrpc/
+# macOS zip clutter and the raw data zip (data is on the group-miniproject branch)
+__MACOSX/
+climate_youtube-*.zip
