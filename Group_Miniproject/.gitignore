@@ -4,3 +4,7 @@
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+# Files the notebook downloads when it runs (only next to the notebook, not data/)
+/thumbs/
+/thumbnails/
+/llm_tools.py
